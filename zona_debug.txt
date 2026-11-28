@@ -18,17 +18,17 @@ Enlaces unicos: 200
   FORMULA 1: 6
   TOROS: 1
   HYPERMOTION: 6
-  DEPORTES: 20
+  DEPORTES: 19
   TENNIS: 3
   TDT: 9
-  LA LIGA: 18
-  NBA: 4
+  LA LIGA: 19
+  NBA: 3
   EUROSPORT: 4
-  MOVISTAR DEPORTES: 23
-  BALONCESTO: 11
-  LIGA DE CAMPEONES: 20
+  MOVISTAR DEPORTES: 21
+  BALONCESTO: 9
+  LIGA DE CAMPEONES: 26
   UFC: 5
-  RFEF TV: 3
+  RFEF TV: 2
   MOTOGP: 7
 Archivo: zona.m3u
 ====================================
