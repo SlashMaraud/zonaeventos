@@ -207,5 +207,3 @@ http://127.0.0.1:6878/ace/getstream?id=38baf312943a30256ffcb1a604e43939555aff9f
 http://127.0.0.1:6878/ace/getstream?id=3c419f0afab24e78a27ff4e84a059e0ca03ca0b1
 #EXTINF:-1 group-title="BALONCESTO",M+ Baloncesto 1080p *
 http://127.0.0.1:6878/ace/getstream?id=c163653b1f2640f6e540ce7eb12f5dd5cb7207f1
-#EXTINF:-1 group-title="BALONCESTO",M+ Baloncesto 1080p **
-http://127.0.0.1:6878/ace/getstream?id=442352c81db7c6be369973ae24f600f79032822c
