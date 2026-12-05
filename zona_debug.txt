@@ -6,17 +6,17 @@ Intento 1 de 4
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
     Respuestas DNS: 13 | registros decodificados: 13 | registros raiz: 7
-    Capa usada: DNS TXT (registros de la web) | enlaces: 120
+    Capa usada: DNS TXT (registros de la web) | enlaces: 118
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 120
+Enlaces unicos: 118
   ELCANO: 50
   NEW_ERA (OTROS): 1
-  MOVISTAR DEPORTES: 22
+  MOVISTAR DEPORTES: 21
   EUROSPORT: 3
   TDT: 5
-  DAZN: 9
+  DAZN: 8
   DEPORTES: 17
   BALONCESTO: 13
 Archivo: zona.m3u
