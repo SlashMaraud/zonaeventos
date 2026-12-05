@@ -1,16 +1,34 @@
-Enlaces en la lista anterior: 169 | minimo esperado: 84
+Enlaces en la lista anterior: 167 | minimo esperado: 83
 Intento 1 de 4
     (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
+    Respuestas DNS: 9 | registros decodificados: 9 | registros raiz: 3
+    Capa usada: DNS TXT (registros de la web) | enlaces: 74
+    Lectura incompleta (74 < 83): se reintenta
+    Texto de la pagina: ''
+Intento 2 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 9 | registros decodificados: 9 | registros raiz: 3
+    Capa usada: DNS TXT (registros de la web) | enlaces: 74
+    Lectura incompleta (74 < 83): se reintenta
+    Texto de la pagina: ''
+Intento 3 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuestas DNS: 24 | registros decodificados: 24 | registros raiz: 1
-    Capa usada: DNS TXT (registros de la web) | enlaces: 167
+    Capa usada: DNS TXT (registros de la web) | enlaces: 166
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 167
+Enlaces unicos: 166
   BALONCESTO: 13
   DAZN: 7
   EUROSPORT: 3
@@ -20,7 +38,7 @@ Enlaces unicos: 167
   LIGA DE CAMPEONES: 12
   MOVISTAR: 1
   MOVISTAR DEPORTES: 10
-  RFEF TV: 4
+  RFEF TV: 3
   TDT: 5
   DEPORTES: 13
   MOTOGP: 6
