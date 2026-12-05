@@ -5,20 +5,20 @@ Intento 1 de 4
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
-    Respuestas DNS: 14 | registros decodificados: 14 | registros raiz: 1
-    Capa usada: DNS TXT (registros de la web) | enlaces: 103
+    Respuestas DNS: 14 | registros decodificados: 14 | registros raiz: 8
+    Capa usada: DNS TXT (registros de la web) | enlaces: 100
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 103
-  BALONCESTO: 13
-  DAZN: 5
-  EUROSPORT: 3
-  MOVISTAR: 1
-  MOVISTAR DEPORTES: 12
-  TDT: 5
-  DEPORTES: 13
+Enlaces unicos: 100
   ELCANO: 50
   NEW_ERA (OTROS): 1
+  MOVISTAR DEPORTES: 11
+  MOVISTAR: 1
+  EUROSPORT: 3
+  TDT: 5
+  DAZN: 5
+  DEPORTES: 11
+  BALONCESTO: 13
 Archivo: zona.m3u
 ====================================
