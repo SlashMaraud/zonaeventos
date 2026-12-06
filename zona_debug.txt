@@ -6,17 +6,17 @@ Intento 1 de 4
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
     Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 2
-    Capa usada: DNS TXT (registros de la web) | enlaces: 59
-    Lectura incompleta (59 < 86): se reintenta
+    Capa usada: DNS TXT (registros de la web) | enlaces: 58
+    Lectura incompleta (58 < 86): se reintenta
     Texto de la pagina: ''
 Intento 2 de 4
     (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 1
-    Capa usada: DNS TXT (registros de la web) | enlaces: 59
-    Lectura incompleta (59 < 86): se reintenta
+    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 2
+    Capa usada: DNS TXT (registros de la web) | enlaces: 58
+    Lectura incompleta (58 < 86): se reintenta
     Texto de la pagina: ''
 Intento 3 de 4
     (no se encontro el boton 'desplegar')
@@ -28,13 +28,14 @@ Intento 3 de 4
     Lectura incompleta (58 < 86): se reintenta
     Texto de la pagina: ''
 Intento 4 de 4
+    (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 1
+    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 2
     Capa usada: DNS TXT (registros de la web) | enlaces: 58
     Lectura incompleta (58 < 86): se reintenta
     Texto de la pagina: ''
 
-AVISO: solo 59 enlaces (antes: 173, minimo esperado: 86).
+AVISO: solo 58 enlaces (antes: 173, minimo esperado: 86).
 Parece una lectura incompleta: no se sobrescribe la lista existente.
