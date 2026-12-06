@@ -14,30 +14,30 @@ Intento 2 de 4
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuestas DNS: 24 | registros decodificados: 24 | registros raiz: 18
+    Respuestas DNS: 24 | registros decodificados: 24 | registros raiz: 1
     Capa usada: DNS TXT (registros de la web) | enlaces: 179
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
 Enlaces unicos: 179
-  MOVISTAR: 1
-  LA LIGA: 19
-  ELCANO: 50
-  NEW_ERA (OTROS): 1
-  MOTOGP: 9
-  HYPERMOTION: 7
-  LIGA DE CAMPEONES: 13
-  FORMULA 1: 5
-  DEPORTES: 16
-  MOVISTAR DEPORTES: 19
-  RFEF TV: 3
-  TENNIS: 3
-  GOLF: 4
-  NBA: 3
-  UFC: 5
+  BALONCESTO: 9
   DAZN: 6
   EUROSPORT: 4
-  BALONCESTO: 9
+  FORMULA 1: 5
+  HYPERMOTION: 7
+  LA LIGA: 19
+  LIGA DE CAMPEONES: 13
+  MOVISTAR: 1
+  MOVISTAR DEPORTES: 19
+  RFEF TV: 3
   TDT: 2
+  DEPORTES: 16
+  GOLF: 4
+  MOTOGP: 9
+  NBA: 3
+  TENNIS: 3
+  UFC: 5
+  ELCANO: 50
+  NEW_ERA (OTROS): 1
 Archivo: zona.m3u
 ====================================
