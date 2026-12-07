@@ -5,22 +5,31 @@ Intento 1 de 4
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 83): se reintenta
+    Texto de la pagina: ''
+Intento 2 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuestas DNS: 24 | registros decodificados: 24 | registros raiz: 18
-    Capa usada: DNS TXT (registros de la web) | enlaces: 167
+    Capa usada: DNS TXT (registros de la web) | enlaces: 160
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 167
+Enlaces unicos: 160
   MOVISTAR: 1
-  LA LIGA: 16
+  LA LIGA: 13
   ELCANO: 50
   NEW_ERA (OTROS): 1
   MOTOGP: 9
-  HYPERMOTION: 7
+  HYPERMOTION: 5
   LIGA DE CAMPEONES: 12
   FORMULA 1: 3
   DEPORTES: 16
-  MOVISTAR DEPORTES: 17
+  MOVISTAR DEPORTES: 15
   RFEF TV: 2
   TENNIS: 3
   GOLF: 3
