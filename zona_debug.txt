@@ -1,4 +1,4 @@
-Enlaces en la lista anterior: 167 | minimo esperado: 83
+Enlaces en la lista anterior: 160 | minimo esperado: 80
 Intento 1 de 4
     (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
@@ -7,26 +7,35 @@ Intento 1 de 4
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
     Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
     Capa usada: DNS TXT (registros de la web) | enlaces: 51
-    Lectura incompleta (51 < 83): se reintenta
+    Lectura incompleta (51 < 80): se reintenta
     Texto de la pagina: ''
 Intento 2 de 4
     (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 80): se reintenta
+    Texto de la pagina: ''
+Intento 3 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuestas DNS: 24 | registros decodificados: 24 | registros raiz: 18
-    Capa usada: DNS TXT (registros de la web) | enlaces: 160
+    Capa usada: DNS TXT (registros de la web) | enlaces: 159
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 160
+Enlaces unicos: 159
   MOVISTAR: 1
   LA LIGA: 13
   ELCANO: 50
   NEW_ERA (OTROS): 1
   MOTOGP: 9
   HYPERMOTION: 5
-  LIGA DE CAMPEONES: 12
+  LIGA DE CAMPEONES: 11
   FORMULA 1: 3
   DEPORTES: 16
   MOVISTAR DEPORTES: 15
