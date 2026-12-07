@@ -5,9 +5,9 @@ Intento 1 de 4
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
-    Respuestas DNS: 19 | registros decodificados: 19 | registros raiz: 14
-    Capa usada: DNS TXT (registros de la web) | enlaces: 69
-    Lectura incompleta (69 < 79): se reintenta
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 79): se reintenta
     Texto de la pagina: ''
 Intento 2 de 4
     (no se encontro el boton 'desplegar')
@@ -37,5 +37,5 @@ Intento 4 de 4
     Lectura incompleta (51 < 79): se reintenta
     Texto de la pagina: ''
 
-AVISO: solo 69 enlaces (antes: 158, minimo esperado: 79).
+AVISO: solo 51 enlaces (antes: 158, minimo esperado: 79).
 Parece una lectura incompleta: no se sobrescribe la lista existente.
