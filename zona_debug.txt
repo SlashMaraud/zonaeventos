@@ -28,13 +28,14 @@ Intento 3 de 4
     Lectura incompleta (51 < 71): se reintenta
     Texto de la pagina: ''
 Intento 4 de 4
-    Titulo de la pagina: 'CANALES MOVISTAR + DAZN'
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
     Capa usada: DNS TXT (registros de la web) | enlaces: 51
     Lectura incompleta (51 < 71): se reintenta
-    Texto de la pagina: 'CANALES MOVISTAR + DAZN\n\nPara reproducir estos canales es necesario tener instalada en windows la aplicacion acestream.\n\n⬇️ Descargar Acestream\n\nPara reproducir estos canales es necesario tener instalada en android la aplicacion Canalpeer.\n\n📢 Descargar CanalPeer\nLA MEJOR FORMA DE APOYAR ES COMPARTIE'
+    Texto de la pagina: ''
 
 AVISO: solo 51 enlaces (antes: 143, minimo esperado: 71).
 Parece una lectura incompleta: no se sobrescribe la lista existente.
