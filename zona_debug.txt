@@ -1,4 +1,4 @@
-Enlaces en la lista anterior: 143 | minimo esperado: 71
+Enlaces en la lista anterior: 156 | minimo esperado: 78
 Intento 1 de 4
     (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
@@ -7,37 +7,34 @@ Intento 1 de 4
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
     Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
     Capa usada: DNS TXT (registros de la web) | enlaces: 51
-    Lectura incompleta (51 < 71): se reintenta
+    Lectura incompleta (51 < 78): se reintenta
     Texto de la pagina: ''
 Intento 2 de 4
     (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuestas DNS: 24 | registros decodificados: 24 | registros raiz: 1
-    Capa usada: DNS TXT (registros de la web) | enlaces: 156
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 78): se reintenta
+    Texto de la pagina: ''
+Intento 3 de 4
+    Titulo de la pagina: 'CANALES MOVISTAR + DAZN'
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 78): se reintenta
+    Texto de la pagina: 'CANALES MOVISTAR + DAZN\n\nPara reproducir estos canales es necesario tener instalada en windows la aplicacion acestream.\n\n⬇️ Descargar Acestream\n\nPara reproducir estos canales es necesario tener instalada en android la aplicacion Canalpeer.\n\n📢 Descargar CanalPeer\nLA MEJOR FORMA DE APOYAR ES COMPARTIE'
+Intento 4 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 78): se reintenta
+    Texto de la pagina: ''
 
-====================================
-LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 156
-  BALONCESTO: 12
-  DAZN: 8
-  EUROSPORT: 6
-  FORMULA 1: 6
-  HYPERMOTION: 4
-  LA LIGA: 15
-  LIGA DE CAMPEONES: 20
-  MOVISTAR: 1
-  MOVISTAR DEPORTES: 8
-  RFEF TV: 1
-  TDT: 2
-  AYUDANOS: 2
-  DEPORTES: 12
-  GOLF: 2
-  NBA: 3
-  MOTOGP: 2
-  OTROS: 1
-  ELCANO: 50
-  NEW_ERA (OTROS): 1
-Archivo: zona.m3u
-====================================
+AVISO: solo 51 enlaces (antes: 156, minimo esperado: 78).
+Parece una lectura incompleta: no se sobrescribe la lista existente.
