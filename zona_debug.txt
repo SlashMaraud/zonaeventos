@@ -4,37 +4,30 @@ Intento 1 de 4
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
-    Capa usada: DNS TXT (registros de la web) | enlaces: 51
-    Lectura incompleta (51 < 77): se reintenta
-    Texto de la pagina: ''
-Intento 2 de 4
-    (no se encontro el boton 'desplegar')
-    Titulo de la pagina: ''
-    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
-    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
-    Capa usada: DNS TXT (registros de la web) | enlaces: 51
-    Lectura incompleta (51 < 77): se reintenta
-    Texto de la pagina: ''
-Intento 3 de 4
-    (no se encontro el boton 'desplegar')
-    Titulo de la pagina: ''
-    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
-    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
-    Capa usada: DNS TXT (registros de la web) | enlaces: 51
-    Lectura incompleta (51 < 77): se reintenta
-    Texto de la pagina: ''
-Intento 4 de 4
-    (no se encontro el boton 'desplegar')
-    Titulo de la pagina: ''
-    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
-    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
-    Capa usada: DNS TXT (registros de la web) | enlaces: 51
-    Lectura incompleta (51 < 77): se reintenta
-    Texto de la pagina: ''
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
+    Respuestas DNS: 23 | registros decodificados: 23 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 137
 
-AVISO: solo 51 enlaces (antes: 155, minimo esperado: 77).
-Parece una lectura incompleta: no se sobrescribe la lista existente.
+====================================
+LISTA M3U GENERADA CORRECTAMENTE
+Enlaces unicos: 137
+  BALONCESTO: 11
+  DAZN: 6
+  EUROSPORT: 4
+  FORMULA 1: 4
+  HYPERMOTION: 3
+  LA LIGA: 9
+  LIGA DE CAMPEONES: 12
+  MOVISTAR: 1
+  MOVISTAR DEPORTES: 14
+  RFEF TV: 1
+  GOLF: 1
+  MOTOGP: 4
+  TDT: 5
+  AYUDANOS: 1
+  DEPORTES: 7
+  NBA: 3
+  ELCANO: 50
+  NEW_ERA (OTROS): 1
+Archivo: zona.m3u
+====================================
