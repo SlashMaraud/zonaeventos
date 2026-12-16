@@ -1,20 +1,20 @@
-Enlaces en la lista anterior: 118 | minimo esperado: 59
+Enlaces en la lista anterior: 98 | minimo esperado: 49
 Intento 1 de 4
+    (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
-    Respuestas DNS: 11 | registros decodificados: 11 | registros raiz: 5
-    Capa usada: DNS TXT (registros de la web) | enlaces: 98
+    Respuestas DNS: 11 | registros decodificados: 11 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 94
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 98
+Enlaces unicos: 94
+  BALONCESTO: 10
+  DAZN: 7
+  EUROSPORT: 6
+  LIGA DE CAMPEONES: 20
   ELCANO: 50
   NEW_ERA (OTROS): 1
-  DAZN: 7
-  LIGA DE CAMPEONES: 23
-  BALONCESTO: 11
-  EUROSPORT: 6
 Archivo: zona.m3u
 ====================================
