@@ -5,18 +5,18 @@ Intento 1 de 4
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
-    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
-    Capa usada: DNS TXT (registros de la web) | enlaces: 51
-    Lectura incompleta (51 < 81): se reintenta
+    Respuestas DNS: 3 | registros decodificados: 3 | registros raiz: 1
+    Capa usada: ninguna | enlaces: 0
+    Lectura incompleta (0 < 81): se reintenta
     Texto de la pagina: ''
 Intento 2 de 4
     (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuestas DNS: 0 | registros decodificados: 0
-    Capa usada: ninguna | enlaces: 0
-    Lectura incompleta (0 < 81): se reintenta
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 81): se reintenta
     Texto de la pagina: ''
 Intento 3 de 4
     (no se encontro el boton 'desplegar')
