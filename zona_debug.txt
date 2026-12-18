@@ -1,36 +1,41 @@
-Enlaces en la lista anterior: 162 | minimo esperado: 81
+Enlaces en la lista anterior: 183 | minimo esperado: 91
 Intento 1 de 4
     (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
-    Respuestas DNS: 26 | registros decodificados: 26 | registros raiz: 20
-    Capa usada: DNS TXT (registros de la web) | enlaces: 183
+    Respuestas DNS: 6 | registros decodificados: 6 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 1
+    Lectura incompleta (1 < 91): se reintenta
+    Texto de la pagina: ''
+Intento 2 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 91): se reintenta
+    Texto de la pagina: ''
+Intento 3 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 91): se reintenta
+    Texto de la pagina: ''
+Intento 4 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 91): se reintenta
+    Texto de la pagina: ''
 
-====================================
-LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 183
-  FORMULA 1: 5
-  ELCANO: 50
-  NEW_ERA (OTROS): 1
-  GOLF: 3
-  DAZN: 6
-  LA LIGA: 21
-  LIGA DE CAMPEONES: 16
-  MUNDIAL: 5
-  UFC: 1
-  MOVISTAR DEPORTES: 23
-  BALONCESTO: 9
-  RFEF TV: 2
-  TENNIS: 2
-  OTROS: 7
-  HYPERMOTION: 3
-  TDT: 6
-  EUROSPORT: 3
-  NBA: 1
-  MOVISTAR: 3
-  MOTOGP: 6
-  DEPORTES: 10
-Archivo: zona.m3u
-====================================
+AVISO: solo 51 enlaces (antes: 183, minimo esperado: 91).
+Parece una lectura incompleta: no se sobrescribe la lista existente.
