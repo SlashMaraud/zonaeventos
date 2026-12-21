@@ -5,31 +5,37 @@ Intento 1 de 4
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
-    Respuestas DNS: 25 | registros decodificados: 25 | registros raiz: 1
-    Capa usada: DNS TXT (registros de la web) | enlaces: 180
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 90): se reintenta
+    Texto de la pagina: ''
+Intento 2 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 90): se reintenta
+    Texto de la pagina: ''
+Intento 3 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 90): se reintenta
+    Texto de la pagina: ''
+Intento 4 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 7 | registros decodificados: 7 | registros raiz: 1
+    Capa usada: DNS TXT (registros de la web) | enlaces: 51
+    Lectura incompleta (51 < 90): se reintenta
+    Texto de la pagina: ''
 
-====================================
-LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 180
-  BALONCESTO: 7
-  DAZN: 5
-  EUROSPORT: 6
-  FORMULA 1: 3
-  HYPERMOTION: 7
-  LA LIGA: 22
-  LIGA DE CAMPEONES: 14
-  MOVISTAR DEPORTES: 21
-  RFEF TV: 3
-  TDT: 4
-  DEPORTES: 15
-  GOLF: 3
-  INFANTIL: 1
-  MOTOGP: 6
-  MUNDIAL: 5
-  TENNIS: 2
-  UFC: 1
-  OTROS: 4
-  ELCANO: 50
-  NEW_ERA (OTROS): 1
-Archivo: zona.m3u
-====================================
+AVISO: solo 51 enlaces (antes: 180, minimo esperado: 90).
+Parece una lectura incompleta: no se sobrescribe la lista existente.
