@@ -1,4 +1,16 @@
 #EXTM3U
+#EXTINF:-1 group-title="TDT",CUATRO 1080p **
+http://127.0.0.1:6878/ace/getstream?id=1abae3e3c1c19f960107b5bdc995168fe9ccdc1a
+#EXTINF:-1 group-title="TDT",La 1 TVE 1080p **
+http://127.0.0.1:6878/ace/getstream?id=4de38bcfa5bde80adfeeecdc07d514c64e1cc722
+#EXTINF:-1 group-title="TDT",La 1 TVE 1080p **
+http://127.0.0.1:6878/ace/getstream?id=13fc25419dd6705c58e07017f5dd0a46b2de99b4
+#EXTINF:-1 group-title="TDT",La 2 TVE 1080p **
+http://127.0.0.1:6878/ace/getstream?id=e9731b0ffd077b17e508e8b073fef8ab6001b397
+#EXTINF:-1 group-title="TDT",M+ 0 1080p **
+http://127.0.0.1:6878/ace/getstream?id=d5217c6de24c7252065cb7252a46a5aa668a5fa6
+#EXTINF:-1 group-title="TDT",Telecinco 1080p **
+http://127.0.0.1:6878/ace/getstream?id=29d0380e4b5048304629021e86f5040487563f3a
 #EXTINF:-1 group-title="ELCANO",MOVISTAR DEPORTES 8
 http://127.0.0.1:6878/ace/getstream?id=29b1e1f1009f52d5adf95e4d6089154d8ec0365b
 #EXTINF:-1 group-title="ELCANO",MOVISTAR VAMOS
