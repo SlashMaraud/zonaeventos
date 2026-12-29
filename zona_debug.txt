@@ -5,37 +5,37 @@ Intento 1 de 4
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
-    Respuestas DNS: 3 | registros decodificados: 3 | registros raiz: 1
-    Capa usada: DNS TXT (registros de la web) | enlaces: 1
-    Lectura incompleta (1 < 67): se reintenta
+    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 2
+    Capa usada: DNS TXT (registros de la web) | enlaces: 55
+    Lectura incompleta (55 < 67): se reintenta
     Texto de la pagina: ''
 Intento 2 de 4
     (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuestas DNS: 22 | registros decodificados: 22 | registros raiz: 16
-    Capa usada: DNS TXT (registros de la web) | enlaces: 135
+    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 2
+    Capa usada: DNS TXT (registros de la web) | enlaces: 55
+    Lectura incompleta (55 < 67): se reintenta
+    Texto de la pagina: ''
+Intento 3 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 2
+    Capa usada: DNS TXT (registros de la web) | enlaces: 55
+    Lectura incompleta (55 < 67): se reintenta
+    Texto de la pagina: ''
+Intento 4 de 4
+    (no se encontro el boton 'desplegar')
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
+    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 2
+    Capa usada: DNS TXT (registros de la web) | enlaces: 55
+    Lectura incompleta (55 < 67): se reintenta
+    Texto de la pagina: ''
 
-====================================
-LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 135
-  DAZN: 3
-  ELCANO: 50
-  NEW_ERA (OTROS): 1
-  EUROSPORT: 6
-  DEPORTES: 8
-  HYPERMOTION: 4
-  OTROS: 1
-  NBA: 1
-  AYUDANOS: 1
-  DARDOS: 1
-  MOTOGP: 4
-  INFANTIL: 1
-  BALONCESTO: 10
-  LA LIGA: 15
-  FORMULA 1: 3
-  MOVISTAR DEPORTES: 18
-  LIGA DE CAMPEONES: 8
-Archivo: zona.m3u
-====================================
+AVISO: solo 55 enlaces (antes: 135, minimo esperado: 67).
+Parece una lectura incompleta: no se sobrescribe la lista existente.
