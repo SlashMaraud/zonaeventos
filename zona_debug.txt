@@ -5,14 +5,32 @@ Intento 1 de 4
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
-    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 2
-    Capa usada: DNS TXT (registros de la web) | enlaces: 55
+    Respuestas DNS: 26 | registros decodificados: 26 | registros raiz: 20
+    Capa usada: DNS TXT (registros de la web) | enlaces: 181
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 55
-  RFEF TV: 4
+Enlaces unicos: 181
+  MOTOGP: 6
+  GOLF: 1
   ELCANO: 50
   NEW_ERA (OTROS): 1
+  HYPERMOTION: 5
+  BALONCESTO: 13
+  DARDOS: 1
+  TDT: 4
+  FORMULA 1: 3
+  UFC: 1
+  OTROS: 3
+  RFEF TV: 1
+  DAZN: 6
+  TENNIS: 1
+  LIGA DE CAMPEONES: 13
+  EUROSPORT: 6
+  MUNDIAL: 4
+  NBA: 2
+  MOVISTAR DEPORTES: 22
+  LA LIGA: 22
+  DEPORTES: 16
 Archivo: zona.m3u
 ====================================
