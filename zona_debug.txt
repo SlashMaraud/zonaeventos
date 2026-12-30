@@ -1,20 +1,28 @@
-Enlaces en la lista anterior: 144 | minimo esperado: 72
+Enlaces en la lista anterior: 131 | minimo esperado: 65
 Intento 1 de 4
     (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
+    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 2
+    Capa usada: DNS TXT (registros de la web) | enlaces: 55
+    Lectura incompleta (55 < 65): se reintenta
+    Texto de la pagina: ''
+Intento 2 de 4
+    Titulo de la pagina: ''
+    Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuestas DNS: 21 | registros decodificados: 21 | registros raiz: 15
-    Capa usada: DNS TXT (registros de la web) | enlaces: 131
+    Capa usada: DNS TXT (registros de la web) | enlaces: 127
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 131
+Enlaces unicos: 127
   MOTOGP: 2
   ELCANO: 50
   NEW_ERA (OTROS): 1
-  HYPERMOTION: 7
+  HYPERMOTION: 6
   BALONCESTO: 10
   DARDOS: 1
   FORMULA 1: 2
@@ -24,8 +32,8 @@ Enlaces unicos: 131
   LIGA DE CAMPEONES: 6
   EUROSPORT: 6
   INFANTIL: 1
-  MOVISTAR DEPORTES: 11
-  LA LIGA: 15
-  DEPORTES: 13
+  MOVISTAR DEPORTES: 10
+  LA LIGA: 14
+  DEPORTES: 12
 Archivo: zona.m3u
 ====================================
