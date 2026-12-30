@@ -1,4 +1,4 @@
-Enlaces en la lista anterior: 107 | minimo esperado: 53
+Enlaces en la lista anterior: 159 | minimo esperado: 79
 Intento 1 de 4
     (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
@@ -6,28 +6,28 @@ Intento 1 de 4
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
     Respuestas DNS: 23 | registros decodificados: 23 | registros raiz: 17
-    Capa usada: DNS TXT (registros de la web) | enlaces: 159
+    Capa usada: DNS TXT (registros de la web) | enlaces: 147
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 159
+Enlaces unicos: 147
   MOTOGP: 3
+  OTROS: 3
   ELCANO: 50
   NEW_ERA (OTROS): 1
-  HYPERMOTION: 7
-  BALONCESTO: 17
+  HYPERMOTION: 6
+  BALONCESTO: 13
   DARDOS: 1
   FORMULA 1: 2
   GOLF: 1
-  DAZN: 6
+  DAZN: 4
   TENNIS: 1
-  LIGA DE CAMPEONES: 12
-  NBA: 1
+  LIGA DE CAMPEONES: 9
   EUROSPORT: 6
   RFEF TV: 1
   INFANTIL: 1
-  MOVISTAR DEPORTES: 15
+  MOVISTAR DEPORTES: 14
   LA LIGA: 18
-  DEPORTES: 16
+  DEPORTES: 13
 Archivo: zona.m3u
 ====================================
