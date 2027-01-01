@@ -4,7 +4,8 @@ Intento 1 de 4
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 2
+    Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
+    Respuestas DNS: 8 | registros decodificados: 8 | registros raiz: 1
     Capa usada: DNS TXT (registros de la web) | enlaces: 55
     Lectura incompleta (55 < 62): se reintenta
     Texto de la pagina: ''
