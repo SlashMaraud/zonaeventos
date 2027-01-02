@@ -1,16 +1,14 @@
-Enlaces en la lista anterior: 155 | minimo esperado: 77
+Enlaces en la lista anterior: 136 | minimo esperado: 68
 Intento 1 de 4
-    (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
-    Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
     Respuestas DNS: 24 | registros decodificados: 24 | registros raiz: 18
-    Capa usada: DNS TXT (registros de la web) | enlaces: 136
+    Capa usada: DNS TXT (registros de la web) | enlaces: 135
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 136
+Enlaces unicos: 135
   NBA: 3
   ELCANO: 50
   NEW_ERA (OTROS): 1
@@ -27,7 +25,7 @@ Enlaces unicos: 136
   EUROSPORT: 5
   DAZN: 4
   INFANTIL: 1
-  BALONCESTO: 8
+  BALONCESTO: 7
   HYPERMOTION: 5
   DEPORTES: 14
 Archivo: zona.m3u
