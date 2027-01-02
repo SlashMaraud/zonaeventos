@@ -1,16 +1,15 @@
-Enlaces en la lista anterior: 131 | minimo esperado: 65
+Enlaces en la lista anterior: 128 | minimo esperado: 64
 Intento 1 de 4
-    (no se encontro el boton 'desplegar')
     Titulo de la pagina: ''
     Respuesta: https://cdn.jsdelivr.net/npm/disable-devtool
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/
     Respuesta: https://zonaeventoslive.infinityfreeapp.com/aes.js
     Respuestas DNS: 24 | registros decodificados: 24 | registros raiz: 18
-    Capa usada: DNS TXT (registros de la web) | enlaces: 128
+    Capa usada: DNS TXT (registros de la web) | enlaces: 126
 
 ====================================
 LISTA M3U GENERADA CORRECTAMENTE
-Enlaces unicos: 128
+Enlaces unicos: 126
   NBA: 2
   ELCANO: 50
   NEW_ERA (OTROS): 1
@@ -22,7 +21,7 @@ Enlaces unicos: 128
   GOLF: 1
   RFEF TV: 3
   MOTOGP: 1
-  LA LIGA: 13
+  LA LIGA: 11
   TENNIS: 5
   EUROSPORT: 5
   DAZN: 3
